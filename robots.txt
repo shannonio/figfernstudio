@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://figfernstudio.com/sitemap.xml
+Sitemap: https://figandfernstudio.com/sitemap.xml

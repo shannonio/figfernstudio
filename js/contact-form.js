@@ -64,9 +64,9 @@
       .catch(function () {
         if (note) {
           note.textContent =
-            "Something went wrong sending that. Please email hello@figfernstudio.com directly.";
+            "Something went wrong sending that. Please email hello@figandfernstudio.com directly.";
         }
-        showErrorToast("Something went wrong. Please email hello@figfernstudio.com directly.");
+        showErrorToast("Something went wrong. Please email hello@figandfernstudio.com directly.");
         if (button) {
           button.disabled = false;
           button.textContent = buttonLabel;

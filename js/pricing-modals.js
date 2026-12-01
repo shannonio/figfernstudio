@@ -21,7 +21,7 @@
   var contactForm = document.getElementById("contact-form");
   var ajaxUrl = contactForm
     ? contactForm.getAttribute("action").replace("formsubmit.co/", "formsubmit.co/ajax/")
-    : "https://formsubmit.co/ajax/hello@figfernstudio.com";
+    : "https://formsubmit.co/ajax/hello@figandfernstudio.com";
 
   function trackLead(stage, plan) {
     if (typeof gtag === "function") {
@@ -109,7 +109,7 @@
       .catch(function () {
         if (emailNote) {
           emailNote.textContent =
-            "That didn't go through. Please try again, or email hello@figfernstudio.com directly.";
+            "That didn't go through. Please try again, or email hello@figandfernstudio.com directly.";
         }
         if (emailSubmit) {
           emailSubmit.disabled = false;
@@ -142,7 +142,7 @@
       .catch(function () {
         if (detailsNote) {
           detailsNote.textContent =
-            "That didn't go through. Please try again, or email hello@figfernstudio.com directly.";
+            "That didn't go through. Please try again, or email hello@figandfernstudio.com directly.";
         }
         if (detailsSubmit) {
           detailsSubmit.disabled = false;
